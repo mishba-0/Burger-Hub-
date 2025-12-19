@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BurgerHub Pro</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+  <h1 class="logo">Burger<span>Hub</span></h1>
+  <div id="menuToggle">&#9776;</div>
+  <nav id="navbar">
+    <a href="#home" class="nav-link">Home</a>
+    <a href="#menu" class="nav-link">Menu</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#order" class="nav-link">Order</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </nav>
+  <button id="darkModeToggle">🌙</button>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div id="particles-js"></div>
+  <video autoplay muted loop id="heroVideo">
+    <source src="burger-bg.mp4" type="video/mp4">
+  </video>
+  <div class="hero-content">
+    <h2>Best Burgers in Town 🍔</h2>
+    <p>Fresh • Juicy • Delicious</p>
+    <button class="btn" id="playVideoBtn">Watch Video ▶</button>
+  </div>
+</section>
+
+<!-- ===== VIDEO POPUP ===== -->
+<div class="video-popup" id="videoPopup">
+  <div class="video-box">
+    <span class="close-btn" id="closeVideo">✖</span>
+    <iframe width="560" height="315" 
+      src="https://www.youtube.com/embed/x1HBbBu4ODg?autoplay=1" 
+      title="YouTube video player" frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>
+
+<!-- ===== MENU ===== -->
+<section class="menu" id="menu">
+  <h2>Our Burgers</h2>
+  <div class="menu-box">
+    <div class="item" data-name="Cheese Burger">
+      <img src="./burger 1.jpg" alt="Cheese Burger">
+      <h3>Cheese Burger</h3>
+      <p class="info">Beef patty with melted cheese</p>
+      <span>$5.99</span>
+      <button class="btn orderBtn">Order Now</button>
+    </div>
+    <div class="item" data-name="Chicken Burger">
+      <img src="./burger 3.jpg" alt="Chicken Burger">
+      <h3>Chicken Burger</h3>
+      <p class="info">Crispy chicken with fresh lettuce</p>
+      <span>$6.49</span>
+      <button class="btn orderBtn">Order Now</button>
+    </div>
+    <div class="item" data-name="Double Burger">
+      <img src="./burger 4.avif" alt="Double Burger">
+      <h3>Double Burger</h3>
+      <p class="info">Two beef patties & special sauce</p>
+      <span>$7.99</span>
+      <button class="btn orderBtn">Order Now</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <h2>About BurgerHub</h2>
+  <p>
+    BurgerHub serves the best quality burgers made with fresh ingredients.
+    Our mission is to give you a delicious and unforgettable burger experience 🍔
+  </p>
+</section>
+
+<!-- ===== ORDER ===== -->
+<section class="order" id="order">
+  <h2>Place Your Order</h2>
+  <form id="orderForm">
+    <input type="text" placeholder="Your Name" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <select id="burgerSelect" required>
+      <option value="">Select Burger</option>
+      <option>Cheese Burger</option>
+      <option>Chicken Burger</option>
+      <option>Double Burger</option>
+    </select>
+    <input type="number" placeholder="Quantity" min="1" required>
+    <button class="btn">Place Order</button>
+  </form>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <p>📞 03xx-xxxxxx</p>
+  <p>📍 Main Street, Food City</p>
+</section>
+
+<footer>
+  <p>© 2025 BurgerHub. Misbhatahiriqbal@gmail.com</p>
+</footer>
+
+<script src="app.js"></script>
+<script src="particles.js"></script>
+</body>
+</html>
